@@ -164,20 +164,3 @@ With basic authentication:
   }
 }
 ```
-
-### Other Configuration
-
-#### NODE_ENV (Optional)
-
-- **Type:** String
-- **Default:** Not set
-- **Description:** Can be used for debugging or logging purposes
-
-**Example:**
-```json
-{
-  "env": {
-    "NODE_ENV": "development"
-  }
-}
-```
