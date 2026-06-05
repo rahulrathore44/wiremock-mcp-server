@@ -77,12 +77,3 @@ Create a stub for GET /api/cors-endpoint with these response headers:
 ```
 Generate a stub that only matches POST /api/webhook when the Content-Type header is application/json
 ```
-
-## Expected Results
-
-Each request should return:
-1. **Java code** using WireMock's fluent API
-2. **JSON configuration** that can be saved to the mappings directory
-3. Proper formatting and syntax
-4. Import statements for Java examples
-5. Appropriate headers and status codes
