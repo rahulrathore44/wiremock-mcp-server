@@ -85,29 +85,3 @@ wiremock-mcp-server/
 ├── claude-config-example.json      # Claude config example
 └── PROJECT-SUMMARY.md              # This file
 ```
-
-## Usage Statistics
-
-- **Total code lines**: ~700 TypeScript lines
-- **Documentation examples parsed**: 62 (26 from stubbing, 36 from request-matching)
-- **Tools generated from docs**: 28 (11 from stubbing, 17 from request-matching)
-- **Core tools exposed**: 6
-- **Dependencies**: 2 production, 2 development
-
-## Example Workflow
-
-1. User asks: "Generate a stub for GET /api/users returning 200"
-2. Claude invokes `generate_basic_stub` tool with parameters
-3. MCP server receives tool call
-4. Stub generator creates both JSON and Java code
-5. Formatted result returned to Claude
-6. User sees both formats with proper syntax highlighting
-
-## What Makes This Special
-
-1. **Documentation-driven**: Automatically extracts patterns from official docs
-2. **Dual format**: Always generates both Java and JSON (configurable)
-3. **Production-ready**: Generated code is copy-paste ready
-4. **Learning tool**: Can explore documentation examples interactively
-5. **Type-safe**: Full TypeScript implementation with strict typing
-6. **Extensible**: Easy to add new stub types or features
